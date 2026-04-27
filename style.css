@@ -1,0 +1,95 @@
+/* Modern Engineering Dark Theme */
+body {
+    background: url('backgound_test.jpg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+/* Glassmorphism Container */
+.main-container {
+    width: 90%;
+    max-width: 650px;
+    padding: 50px 40px;
+    background: rgba(15, 23, 42, 0.85); /* Deep dark blue with transparency */
+    backdrop-filter: blur(10px); /* Blurs the background image behind the box */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.main-container h1 {
+    margin-bottom: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    background: linear-gradient(to right, #38bdf8, #818cf8); /* Gradient text */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info-text {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 17px;
+    text-align: justify; /* Better readability for academic text */
+    margin-bottom: 20px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(56, 189, 248, 0.5), transparent);
+    margin: 30px auto;
+}
+
+.img-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-bottom: 25px;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.img-box img {
+    width: 100px;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.4));
+}
+
+.designer-name {
+    color: #38bdf8;
+    margin-top: 12px;
+    font-size: 15px;
+    padding: 8px;
+    background: rgba(56, 189, 248, 0.1);
+    border-radius: 8px;
+    display: block;
+    transition: 0.3s ease;
+}
+
+.designer-name:hover {
+    background: rgba(56, 189, 248, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 600px) {
+    .main-container {
+        padding: 30px 20px;
+    }
+    .main-container h1 {
+        font-size: 20px;
+    }
+    .info-text {
+        font-size: 15px;
+    }
+}
